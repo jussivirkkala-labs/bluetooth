@@ -1,5 +1,5 @@
-const CACHE_NAME = 'bluetooth-lab-v1';
-const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
+const CACHE_NAME = 'bluetooth-lab-v2';
+const PRECACHE = ['./', './index.html', './versions.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(PRECACHE)));
